@@ -1,0 +1,61 @@
+tanggal,region_name,kolom,nilai_asli,nilai_baru,alasan
+2016-08-05,Jakarta Utara,Tn/Tx,"Tn=26.0, Tx=21.3","Tn=21.3, Tx=26.0","Tn > Tx, kemungkinan tertukar"
+2016-04-01,Jakarta Timur,Tn/Tx,"Tn=33.4, Tx=24.4","Tn=24.4, Tx=33.4","Tn > Tx, kemungkinan tertukar"
+2016-04-02,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=24.6","Tn=24.6, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-03,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=24.0","Tn=24.0, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-04,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=24.2","Tn=24.2, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-05,Jakarta Timur,Tn/Tx,"Tn=33.8, Tx=25.2","Tn=25.2, Tx=33.8","Tn > Tx, kemungkinan tertukar"
+2016-04-06,Jakarta Timur,Tn/Tx,"Tn=34.2, Tx=25.2","Tn=25.2, Tx=34.2","Tn > Tx, kemungkinan tertukar"
+2016-04-07,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=25.0","Tn=25.0, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-08,Jakarta Timur,Tn/Tx,"Tn=34.4, Tx=25.2","Tn=25.2, Tx=34.4","Tn > Tx, kemungkinan tertukar"
+2016-04-09,Jakarta Timur,Tn/Tx,"Tn=35.0, Tx=25.0","Tn=25.0, Tx=35.0","Tn > Tx, kemungkinan tertukar"
+2016-04-10,Jakarta Timur,Tn/Tx,"Tn=34.8, Tx=24.0","Tn=24.0, Tx=34.8","Tn > Tx, kemungkinan tertukar"
+2016-04-11,Jakarta Timur,Tn/Tx,"Tn=34.2, Tx=24.6","Tn=24.6, Tx=34.2","Tn > Tx, kemungkinan tertukar"
+2016-04-12,Jakarta Timur,Tn/Tx,"Tn=33.0, Tx=25.2","Tn=25.2, Tx=33.0","Tn > Tx, kemungkinan tertukar"
+2016-04-13,Jakarta Timur,Tn/Tx,"Tn=34.2, Tx=25.4","Tn=25.4, Tx=34.2","Tn > Tx, kemungkinan tertukar"
+2016-04-14,Jakarta Timur,Tn/Tx,"Tn=33.8, Tx=25.4","Tn=25.4, Tx=33.8","Tn > Tx, kemungkinan tertukar"
+2016-04-15,Jakarta Timur,Tn/Tx,"Tn=33.8, Tx=25.2","Tn=25.2, Tx=33.8","Tn > Tx, kemungkinan tertukar"
+2016-04-16,Jakarta Timur,Tn/Tx,"Tn=33.6, Tx=24.2","Tn=24.2, Tx=33.6","Tn > Tx, kemungkinan tertukar"
+2016-04-17,Jakarta Timur,Tn/Tx,"Tn=33.0, Tx=25.4","Tn=25.4, Tx=33.0","Tn > Tx, kemungkinan tertukar"
+2016-04-18,Jakarta Timur,Tn/Tx,"Tn=34.2, Tx=24.2","Tn=24.2, Tx=34.2","Tn > Tx, kemungkinan tertukar"
+2016-04-19,Jakarta Timur,Tn/Tx,"Tn=33.8, Tx=25.0","Tn=25.0, Tx=33.8","Tn > Tx, kemungkinan tertukar"
+2016-04-20,Jakarta Timur,Tn/Tx,"Tn=32.8, Tx=25.4","Tn=25.4, Tx=32.8","Tn > Tx, kemungkinan tertukar"
+2016-04-21,Jakarta Timur,Tn/Tx,"Tn=33.0, Tx=23.4","Tn=23.4, Tx=33.0","Tn > Tx, kemungkinan tertukar"
+2016-04-22,Jakarta Timur,Tn/Tx,"Tn=33.6, Tx=24.2","Tn=24.2, Tx=33.6","Tn > Tx, kemungkinan tertukar"
+2016-04-23,Jakarta Timur,Tn/Tx,"Tn=33.0, Tx=25.6","Tn=25.6, Tx=33.0","Tn > Tx, kemungkinan tertukar"
+2016-04-24,Jakarta Timur,Tn/Tx,"Tn=33.6, Tx=24.8","Tn=24.8, Tx=33.6","Tn > Tx, kemungkinan tertukar"
+2016-04-25,Jakarta Timur,Tn/Tx,"Tn=33.4, Tx=25.2","Tn=25.2, Tx=33.4","Tn > Tx, kemungkinan tertukar"
+2016-04-26,Jakarta Timur,Tn/Tx,"Tn=29.6, Tx=25.4","Tn=25.4, Tx=29.6","Tn > Tx, kemungkinan tertukar"
+2016-04-27,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=25.0","Tn=25.0, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-28,Jakarta Timur,Tn/Tx,"Tn=34.2, Tx=25.2","Tn=25.2, Tx=34.2","Tn > Tx, kemungkinan tertukar"
+2016-04-29,Jakarta Timur,Tn/Tx,"Tn=34.0, Tx=25.8","Tn=25.8, Tx=34.0","Tn > Tx, kemungkinan tertukar"
+2016-04-30,Jakarta Timur,Tn/Tx,"Tn=33.8, Tx=25.4","Tn=25.4, Tx=33.8","Tn > Tx, kemungkinan tertukar"
+2016-10-06,Jakarta Selatan,Tn,8.7,,di luar rentang wajar 15-40
+2016-10-31,Jakarta Timur,Tavg,141.6,,di luar rentang wajar 15-40
+2016-11-05,Jakarta Selatan,RH_avg,432.0,,di luar rentang wajar 0-100
+2016-05-01,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-02,Jakarta Timur,ff_x,26.0,,di luar rentang wajar 0-20
+2016-05-03,Jakarta Timur,ff_x,46.0,,di luar rentang wajar 0-20
+2016-05-04,Jakarta Timur,ff_x,21.0,,di luar rentang wajar 0-20
+2016-05-05,Jakarta Timur,ff_x,185.0,,di luar rentang wajar 0-20
+2016-05-06,Jakarta Timur,ff_x,175.0,,di luar rentang wajar 0-20
+2016-05-07,Jakarta Timur,ff_x,93.0,,di luar rentang wajar 0-20
+2016-05-08,Jakarta Timur,ff_x,62.0,,di luar rentang wajar 0-20
+2016-05-09,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-10,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-11,Jakarta Timur,ff_x,46.0,,di luar rentang wajar 0-20
+2016-05-12,Jakarta Timur,ff_x,21.0,,di luar rentang wajar 0-20
+2016-05-13,Jakarta Timur,ff_x,46.0,,di luar rentang wajar 0-20
+2016-05-14,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-15,Jakarta Timur,ff_x,36.0,,di luar rentang wajar 0-20
+2016-05-17,Jakarta Timur,ff_x,129.0,,di luar rentang wajar 0-20
+2016-05-18,Jakarta Timur,ff_x,185.0,,di luar rentang wajar 0-20
+2016-05-21,Jakarta Timur,ff_x,129.0,,di luar rentang wajar 0-20
+2016-05-23,Jakarta Timur,ff_x,51.0,,di luar rentang wajar 0-20
+2016-05-24,Jakarta Timur,ff_x,108.0,,di luar rentang wajar 0-20
+2016-05-25,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-26,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-27,Jakarta Timur,ff_x,41.0,,di luar rentang wajar 0-20
+2016-05-28,Jakarta Timur,ff_x,31.0,,di luar rentang wajar 0-20
+2016-05-29,Jakarta Timur,ff_x,26.0,,di luar rentang wajar 0-20
+2016-05-31,Jakarta Timur,ff_x,185.0,,di luar rentang wajar 0-20
