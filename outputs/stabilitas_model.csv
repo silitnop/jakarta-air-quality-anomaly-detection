@@ -1,9 +1,0 @@
-model,seed,jaccard_vs_42
-IsolationForest,7,0.673469387755102
-IsolationForest,2024,0.7083333333333334
-LOF,7,1.0
-LOF,2024,1.0
-OneClassSVM,7,1.0
-OneClassSVM,2024,1.0
-EllipticEnvelope,7,0.9069767441860465
-EllipticEnvelope,2024,0.9069767441860465

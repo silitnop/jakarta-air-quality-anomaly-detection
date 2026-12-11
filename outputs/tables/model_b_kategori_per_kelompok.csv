@@ -1,0 +1,5 @@
+kelompok,BAIK,SANGAT TIDAK SEHAT,SEDANG,TIDAK SEHAT
+Both,1,1,7,7
+Isolation Forest Only,3,0,17,13
+LOF Only,8,0,25,0
+Neither,214,0,628,38

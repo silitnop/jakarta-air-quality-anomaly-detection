@@ -1,0 +1,5 @@
+kelompok,pm10,so2,co,o3,no2,Observasi
+Isolation Forest Only,70.0,18.0,32.0,80.0,18.0,33
+LOF Only,55.0,32.0,27.0,39.0,5.0,33
+Both,70.5,30.0,33.0,61.0,13.0,16
+Neither,55.0,24.0,25.0,43.0,9.0,880

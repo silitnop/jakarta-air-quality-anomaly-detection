@@ -1,0 +1,13 @@
+Parameter,Nilai,Kandidat Isolation Forest,Kandidat LOF,Jaccard vs 42,Jaccard vs 20
+contamination,0.02,20.0,20.0,,
+contamination,0.05,49.0,49.0,,
+contamination,0.1,97.0,97.0,,
+random_state (IF),7.0,,,0.75,
+random_state (IF),42.0,,,1.0,
+random_state (IF),99.0,,,0.7193,
+random_state (IF),123.0,,,0.6897,
+random_state (IF),2024.0,,,0.7818,
+n_neighbors (LOF),10.0,,,,0.4848
+n_neighbors (LOF),20.0,,,,1.0
+n_neighbors (LOF),30.0,,,,0.661
+n_neighbors (LOF),40.0,,,,0.5077

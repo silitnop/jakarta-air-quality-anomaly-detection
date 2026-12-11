@@ -1,0 +1,5 @@
+Perbandingan,Kandidat Model,Kandidat Baseline,Kandidat Sama,Jaccard
+Isolation Forest vs IQR,49,134,38,0.2621
+Isolation Forest vs Z-Score,49,36,20,0.3077
+LOF vs IQR,49,134,36,0.2449
+LOF vs Z-Score,49,36,14,0.1972

@@ -1,0 +1,8 @@
+Kelompok,Jumlah
+Isolation Forest,49.0
+LOF,49.0
+Keduanya,16.0
+Hanya Isolation Forest,33.0
+Hanya LOF,33.0
+Kandidat unik,82.0
+Persentase kandidat unik,8.52

@@ -1,0 +1,3 @@
+Algoritma,Kandidat B,Kandidat E,Kandidat kedua konfigurasi,Hanya B,Hanya E,Jaccard
+Isolation Forest,35,35,13,22,22,0.2281
+LOF,35,35,14,21,21,0.25

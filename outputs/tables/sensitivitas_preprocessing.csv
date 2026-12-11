@@ -1,0 +1,5 @@
+Skenario,Isolation Forest,LOF
+RR tanpa log1p (konfigurasi E),0.6667,0.5556
+Empat pasangan stasiun (konfigurasi B),0.7414,0.7368
+RobustScaler untuk LOF (konfigurasi E),,0.8421
+Pengecualian konflik suhu (konfigurasi E),0.8333,0.8286

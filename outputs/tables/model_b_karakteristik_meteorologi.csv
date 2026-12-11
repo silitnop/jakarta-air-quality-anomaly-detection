@@ -1,0 +1,5 @@
+kelompok,RR,Tavg,RH_avg
+Isolation Forest Only,2.5 (25),28.4 (32),78.0 (32)
+LOF Only,3.6 (23),27.9 (33),80.0 (33)
+Both,0.2 (9),28.75 (16),75.0 (16)
+Neither,1.6 (652),28.5 (870),78.0 (871)
